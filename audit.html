@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alite Skin Care · Retention Audit (Internal)</title>
+<style>
+  @font-face{font-family:'PorcSerif';font-style:normal;font-weight:700;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2');}
+    </style>
+<style>
+  :root{
+    --page:#f1ecfa; --card:#fdfcff; --ink:#2c2437; --ink2:#645a71; --muted:#8d8399;
+    --ring:rgba(58,46,66,.12); --accent:#f2643b; --accent-ink:#b03e1c; --good:#0ca30c; --good-text:#006300;
+    --warn:#b8860b; --crit:#d03b3b; --seq700:#3a2e42; --hero:#efe7fb; --grid:#e2dbee;
+  }
+  @media (prefers-color-scheme: dark){:root{--page:#221b2c;--card:#2f2739;--ink:#f4f0fa;--ink2:#c3b9d1;--muted:#948aa3;--ring:rgba(244,240,250,.12);--accent:#f2643b;--accent-ink:#ff8a63;--good-text:#3ecf3e;--warn:#e5b53a;--crit:#ff6b6b;--seq700:#e4d4ff;--hero:#3a2f4a;--grid:#3d3449;}}
+  :root[data-theme="dark"]{--page:#221b2c;--card:#2f2739;--ink:#f4f0fa;--ink2:#c3b9d1;--muted:#948aa3;--ring:rgba(244,240,250,.12);--accent:#f2643b;--accent-ink:#ff8a63;--good-text:#3ecf3e;--warn:#e5b53a;--crit:#ff6b6b;--seq700:#e4d4ff;--hero:#3a2f4a;--grid:#3d3449;}
+  :root[data-theme="light"]{--page:#f1ecfa;--card:#fdfcff;--ink:#2c2437;--ink2:#645a71;--muted:#8d8399;--ring:rgba(58,46,66,.12);--accent:#f2643b;--accent-ink:#b03e1c;--good-text:#006300;--warn:#b8860b;--crit:#d03b3b;--seq700:#3a2e42;--hero:#efe7fb;--grid:#e2dbee;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--page);color:var(--ink);font:14.5px/1.6 'Poppins','Inter',system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;}
+  header.top{background:var(--seq700);color:#fff;padding:16px 24px;border-bottom:3px solid var(--accent);}
+  .brandmark{font-family:'PorcSerif',Georgia,serif;font-weight:700;font-size:22px;color:#fff;}
+  .brandmark em{font-style:normal;color:var(--accent);}
+  .subtitle{color:#cfcfcf;font-size:12.5px;margin-top:3px;}
+  .intbadge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--accent);color:#fff;padding:2px 8px;border-radius:99px;margin-left:8px;vertical-align:middle;}
+  nav.tabs{position:sticky;top:0;z-index:10;background:var(--page);border-bottom:1px solid var(--ring);display:flex;flex-wrap:wrap;gap:2px;padding:6px 16px 0;}
+  .tab{appearance:none;border:0;background:none;font-family:'Poppins',sans-serif;font-size:13px;font-weight:600;color:var(--ink2);padding:9px 13px 11px;cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;}
+  .tab:hover{color:var(--ink);}
+  .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent);}
+  .wrap{max-width:1000px;margin:0 auto;padding:22px;}
+  .view{display:none;} .view.active{display:block;}
+  h1{font-family:'PorcSerif',Georgia,serif;font-weight:700;font-size:26px;margin:6px 0 4px;}
+  h2{font-family:'PorcSerif',Georgia,serif;font-weight:700;font-size:18px;margin:0;}
+  .kicker{color:var(--muted);font-size:12.5px;margin:2px 0 0;}
+  .card{background:var(--card);border:1px solid var(--ring);border-radius:10px;padding:18px 20px;margin-top:16px;}
+  .cardhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px;margin-bottom:12px;}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:14px;}
+  .tile{background:var(--card);border:1px solid var(--ring);border-radius:10px;padding:14px 16px;}
+  .tile .v{font-family:'PorcSerif',Georgia,serif;font-weight:800;font-size:24px;line-height:1.1;}
+  .tile .l{font-size:12px;color:var(--ink2);margin-top:4px;line-height:1.35;}
+  .tile.good .v{color:var(--good-text);} .tile.hot .v{color:var(--crit);} .tile.warn .v{color:var(--warn);}
+  table{width:100%;border-collapse:collapse;font-size:12.8px;margin-top:6px;}
+  th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--ring);}
+  th{color:var(--ink2);font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.03em;}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;}
+  .tblwrap{overflow-x:auto;}
+  .good-text{color:var(--good-text);font-weight:600;} .crit{color:var(--crit);font-weight:600;} .warn{color:var(--warn);font-weight:600;}
+  .lede{color:var(--ink2);max-width:74ch;}
+  .lede b{color:var(--ink);}
+  ul.pts{margin:8px 0 0;padding-left:0;list-style:none;}
+  ul.pts li{position:relative;padding-left:24px;font-size:13.5px;margin-bottom:8px;color:var(--ink);line-height:1.55;}
+  ul.pts li::before{content:"✦";position:absolute;left:2px;top:2px;color:var(--accent);font-size:11px;}
+  .split{display:flex;height:26px;border-radius:6px;overflow:hidden;font-size:11px;font-weight:700;color:#fff;margin:10px 0;}
+  .split span{display:flex;align-items:center;justify-content:center;}
+  .flag{border-left:5px solid var(--crit);background:var(--card);border-radius:0 8px 8px 0;padding:12px 16px;margin-top:14px;font-size:13px;border-top:1px solid var(--ring);border-right:1px solid var(--ring);border-bottom:1px solid var(--ring);}
+  .flag.win{border-left-color:var(--good);}
+  .note{font-size:12px;color:var(--muted);margin-top:12px;}
+  .targets{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0 6px;} @media(max-width:900px){.targets{grid-template-columns:1fr;}}
+  .tgt{background:var(--hero);border:1px solid var(--ring);border-radius:12px;padding:14px 16px;text-align:center;}
+  .tgt .lab{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.09em;font-weight:700;}
+  .tgt .amt{font-family:'PorcSerif',Georgia,serif;font-weight:800;font-size:27px;line-height:1.1;margin:6px 0 3px;white-space:nowrap;}
+  .tgt .amt .arr{color:var(--accent);font-size:26px;padding:0 6px;}
+  .tgt .amt .to{color:var(--good-text);}
+  .tgt .sub{font-size:12.5px;color:var(--ink2);line-height:1.45;}
+  ul.check{margin:8px 0 0;padding-left:0;list-style:none;}
+  ul.check li{margin-bottom:8px;font-size:13.5px;line-height:1.55;}
+  ul.check label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;}
+  ul.check input{margin-top:4px;accent-color:var(--accent);flex:none;width:15px;height:15px;}
+  .pending{border:1px dashed var(--warn);border-radius:8px;padding:10px 14px;margin-top:12px;font-size:12.5px;color:var(--ink2);}
+  .pending b{color:var(--warn);}
+  @media(max-width:640px){.wrap{padding:14px;}h1{font-size:22px;}.targets{grid-template-columns:1fr;}.tgt .amt{font-size:28px;}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brandmark">Grovae <em>✦</em> Retention Audit <span class="intbadge">Internal</span></div>
+  <div class="subtitle">Alite Skin Care · Bitespeed panel (verified 27 July 2026) + Shopify order and product exports · Cohort on full order history, 25 September 2024 to 27 July 2026</div>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button class="tab" role="tab" aria-selected="true" data-view="g1">1 · Current State</button>
+  <button class="tab" role="tab" aria-selected="false" data-view="g2">2 · Deep Analysis</button>
+  <button class="tab" role="tab" aria-selected="false" data-view="g4">3 · Email</button>
+  <button class="tab" role="tab" aria-selected="false" data-view="g5">4 · WhatsApp</button>
+  <button class="tab" role="tab" aria-selected="false" data-view="g6">5 · Capture</button>
+  <button class="tab" role="tab" aria-selected="false" data-view="g3">6 · The Plan</button>
+</nav>
+
+<main class="wrap">
+
+<!-- ========== VIEW 1 · CURRENT STATE ========== -->
+<section class="view active" id="v1" data-g="g1">
+  <h1>Executive summary</h1>
+  <p class="kicker">Internal audit of Alite Skincare (aliteskincare.in), the anti-acne brand of Leeford Healthcare, Ludhiana. Shopify store, GoKwik checkout with KwikPass login, WhatsApp retention on Bitespeed.</p>
+  <div class="targets" style="grid-template-columns:1fr">
+    <div class="tgt">
+      <div class="lab">The one goal</div>
+      <div class="amt">4.5<small>%</small> <span class="arr">→</span> <span class="to">10-15<small>%</small></span> <span style="font-size:15px;color:var(--ink2)">of store revenue from retention</span></div>
+      <div class="sub">Today's 4.5% is two weeks of brand-new journeys. The fastest gains cost nothing to acquire: 29,225 dormant customers, 29,787 subscribed prospects and 43,306 identified shoppers, none of them ever messaged.</div>
+
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>The story in three lines</h2></div>
+    <ul class="pts">
+      <li><b>The business:</b> Alite sold ₹86.6 lakh to 28,846 customers between September 2024 and January 2025, went quiet for fifteen months, and relaunched in May 2026 with Leeford's full push behind it: a rebuilt 21-product anti-acne range and a TV campaign from June 2026. June did ₹5.89 lakh, July ₹5.09 lakh so far.</li>
+      <li><b>The dependence:</b> out of every 100 relaunch orders, 90 come from brand-new buyers, and only 59 customers from the old era have returned. Worse, the new traffic is getting harder to convert: July brought more than twice June's sessions and produced fewer orders a day, at 0.18 of every 100 sessions against 0.49 in June.</li>
+      <li><b>The unused asset, in three parts:</b> 29,225 past customers sit dormant with 24,798 emails on file; 29,787 prospects are subscribed and have never bought, so they can be messaged today; and KwikPass identified another 43,306 shoppers between 1 June and 26 July. The store has never sent a single campaign to any of them. The retention journeys that do exist went live only on 13 to 25 July 2026.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Account at a glance</h2></div>
+    <div class="tiles">
+      <div class="tile"><div class="v">32,046</div><div class="l">customers who ever bought (full Shopify history)</div></div>
+      <div class="tile"><div class="v">₹1.01 Cr</div><div class="l">lifetime store revenue · 37,149 valid orders</div></div>
+      <div class="tile"><div class="v">11.58%</div><div class="l">lifetime repeat rate · relaunch era runs 11.17%</div></div>
+      <div class="tile"><div class="v">₹429</div><div class="l">July average order value, up from ₹261 in the old era</div></div>
+      <div class="tile"><div class="v">₹5.09L</div><div class="l">July 2026 store revenue (1 to 27 July)</div></div>
+      <div class="tile good"><div class="v">8 days</div><div class="l">median time to 2nd order in the relaunch era</div></div>
+      <div class="tile"><div class="v">55,435</div><div class="l">subscribers on the Bitespeed list, buyers and non-buyers together (refreshed 16 July)</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Retention summary · what we get, what we retain</h2><span class="kicker">two different measurements, both shown: behaviour-based repeat revenue from the order file, and Bitespeed-attributed journey revenue</span></div>
+    <div class="tiles">
+      <div class="tile"><div class="v">₹22,745</div><div class="l">Bitespeed journey revenue since going live (13 to 27 July)</div></div>
+      <div class="tile"><div class="v">4.5%</div><div class="l">of July store revenue (₹5.09L), with journeys live only half the month</div></div>
+      <div class="tile"><div class="v">₹1.15L</div><div class="l">July repeat-customer revenue (order file, behaviour-based: 22.6% of July)</div></div>
+      <div class="tile hot"><div class="v">₹0</div><div class="l">campaign revenue, ever. No campaign has ever been sent on any channel</div></div>
+    </div>
+    <div class="cardhead" style="margin-top:14px"><h2>Month by month · relaunch era</h2></div>
+    <p class="note" style="margin-top:0">How to read one row: June 2026 did ₹5.89 lakh in store sales, of which ₹74,921 came from customers on a repeat order, which is 12.7 of every ₹100.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Month</th><th class="num">Store revenue</th><th class="num">Orders</th><th class="num">Repeat-order revenue</th><th class="num">Repeat share of revenue</th><th class="num">Bitespeed journey revenue</th></tr></thead>
+      <tbody>
+        <tr><td>May 2026</td><td class="num">₹1.47L</td><td class="num">375</td><td class="num">₹9,309</td><td class="num">6.3%</td><td class="num">not live yet</td></tr>
+        <tr><td>Jun 2026</td><td class="num">₹5.89L</td><td class="num">1,614</td><td class="num">₹74,921</td><td class="num">12.7%</td><td class="num">not live yet</td></tr>
+        <tr><td>Jul 2026 (to 27)</td><td class="num">₹5.09L</td><td class="num">1,187</td><td class="num">₹1.15L</td><td class="num good-text">22.6%</td><td class="num">₹22,745</td></tr>
+      </tbody>
+    </table></div>
+    <div class="cardhead" style="margin-top:14px"><h2>Channel split of retention revenue</h2><span class="kicker">Bitespeed panel, all time (the journeys have only been live since 13 July)</span></div>
+    <div class="split"><span style="width:94%;background:var(--seq700)">WhatsApp 93.7%</span><span style="width:6%;background:var(--accent)">Voice 6.3%</span></div>
+    <p class="note" style="margin-top:0">How to read one row: the WhatsApp journeys earned ₹814 in June and ₹20,507 in July, ₹21,321 in total. Figures are rounded to the nearest rupee, so a column can differ by ₹1 from its parts.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Channel</th><th class="num">June 2026</th><th class="num">July 2026</th><th class="num">Total</th></tr></thead>
+      <tbody>
+        <tr><td>WhatsApp journeys</td><td class="num">₹814</td><td class="num">₹20,507</td><td class="num">₹21,321</td></tr>
+        <tr><td>Voice calling journey</td><td class="num">₹302</td><td class="num">₹1,123</td><td class="num">₹1,424</td></tr>
+        <tr><td>Email, SMS, RCS, push</td><td class="num">₹0</td><td class="num">₹0</td><td class="num">₹0</td></tr>
+        <tr><td><b>All journeys</b></td><td class="num"><b>₹1,116</b></td><td class="num"><b>₹21,630</b></td><td class="num"><b>₹22,745</b></td></tr>
+        <tr><td>Campaigns, every channel</td><td class="num">₹0</td><td class="num">₹0</td><td class="num crit">₹0</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Panel-verified on 27 July 2026. A voice-calling recovery channel is running quietly and earning: it is not in the WhatsApp numbers. Campaign revenue is a measured zero, not an absence: the Broadcasts page shows no broadcast in any state and ₹0 revenue.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Sessions → signups → orders</h2><span class="kicker">the funnel every month must be read on. KwikPass export plus the Shopify order file for the same window.</span></div>
+    <p class="note" style="margin-top:0">How to read one row: the site took 327,673 sessions in June and 663,757 in the first 27 days of July, 991,430 in total, and 0.28 of every 100 of those sessions ended in an order.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th rowspan="2">Stage</th><th class="num" colspan="2">By month</th><th class="num" rowspan="2">Both months</th><th class="num" rowspan="2">Rate of sessions</th><th rowspan="2">What it means</th></tr><tr><th class="num">June</th><th class="num">July (to 27)</th></tr></thead>
+      <tbody>
+        <tr><td>Visitor sessions</td><td class="num">327,673</td><td class="num">663,757</td><td class="num">991,430</td><td class="num">·</td><td>Traffic more than doubled: 10,922 sessions a day in June against 24,584 a day in July.</td></tr>
+        <tr><td>Shoppers identified by KwikPass</td><td class="num">·</td><td class="num">·</td><td class="num">43,306</td><td class="num">4.5%</td><td class="crit">Known people, and zero messages have ever been sent to them. The rate is against the 966,846 sessions in KwikPass's own window, 1 June to 26 July.</td></tr>
+        <tr><td>Logins completed on the site</td><td class="num">·</td><td class="num">·</td><td class="num">2,917</td><td class="num">0.3%</td><td>2,823 through the KwikPass marketing popup and 94 through the login modal, on the same 1 June to 26 July basis.</td></tr>
+        <tr><td>Signups through a Bitespeed popup</td><td class="num crit">0</td><td class="num crit">0</td><td class="num crit">0</td><td class="num crit">0%</td><td>No opt-in tool is live, so nothing feeds the Draft welcome journey.</td></tr>
+        <tr><td>Orders</td><td class="num">1,614</td><td class="num">1,187</td><td class="num">2,801</td><td class="num">0.28%</td><td>Orders fell while traffic doubled: 53.8 a day in June, 44.0 a day in July.</td></tr>
+        <tr><td>Sessions that ended in an order</td><td class="num good-text">0.49%</td><td class="num crit">0.18%</td><td class="num">0.28%</td><td class="num">·</td><td class="crit">Conversion fell by nearly two thirds as the new traffic arrived.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Sessions are Shopify's own figures, June in full and July to the 27th. KwikPass reports its window (1 June to 26 July) as a single total, so identifications and logins cannot be split by month until the GoKwik KwikPass Analytics report is run month by month; their rates are measured against the 966,846 sessions inside that exact window, one day narrower than the 991,430 shown for sessions and orders.</p>
+    <div class="flag"><b>The finding that reframes the whole audit:</b> July traffic was more than double June's, and the store sold less. Orders fell from 53.8 a day to 44.0 a day and each session was worth ₹0.77 against ₹1.80 the month before. Roughly 663,000 people came in July, almost none of them bought, and not one of them was asked for a contact detail, because no popup is live. The brand is paying to fill a bucket with no lid and no bottom.</div>
+    <p class="note"><b>The target:</b> reach the 43,306 already-identified shoppers within the month, put a popup live within the week, and capture 2 of every 100 sessions by month one rising to 3 by month three. On July's traffic, capturing 2 in every 100 sessions is about 13,000 new contacts in a month, more than four times the entire login count of the last two months.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>First purchase vs repeat purchase, month on month</h2><span class="kicker">Shopify order export, full history classifies each customer. Cancelled orders excluded, order-created basis.</span></div>
+    <p class="note" style="margin-top:0">How to read one row: in July 2026 there were 1,187 orders, 954 from first-time buyers and 233 from someone buying again, so 19.6 of every 100 orders were repeat.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Month</th><th class="num">Orders</th><th class="num">First-time</th><th class="num">Repeat</th><th class="num">Repeat % of orders</th><th class="num">Repeat % of revenue</th></tr></thead>
+      <tbody>
+        <tr><td>May 2026</td><td class="num">375</td><td class="num">353</td><td class="num">22</td><td class="num">5.9%</td><td class="num">6.3%</td></tr>
+        <tr><td>Jun 2026</td><td class="num">1,614</td><td class="num">1,426</td><td class="num">188</td><td class="num">11.6%</td><td class="num">12.7%</td></tr>
+        <tr><td>Jul (to 27)</td><td class="num">1,187</td><td class="num">954</td><td class="num">233</td><td class="num good-text">19.6%</td><td class="num good-text">22.6%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">The repeat share is climbing on its own as the relaunch base ages: 5.9% of orders in May, 11.6% in June, 19.6% in July. The journeys went live mid-July; this climb is mostly natural product behaviour. Acne care runs out and people come back fast.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Channel board</h2><span class="kicker">every surface, one line each</span></div>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Channel</th><th>Status</th><th class="num">Revenue to date</th><th>Verdict</th></tr></thead>
+      <tbody>
+        <tr><td><b>WhatsApp journeys (Bitespeed)</b></td><td class="good-text">✅ live 13-25 July</td><td class="num">₹21,321</td><td>24 of the 25 live journeys. The 90-day churn journey is already the top earner. The refill and cross-sell journeys have not sent anything yet, though they are only 11 to 14 days old, and 19 more journeys sit finished in Draft.</td></tr>
+        <tr><td><b>WhatsApp campaigns</b></td><td class="crit">✕ never sent</td><td class="num">₹0</td><td>No broadcast has ever gone out. The 29,225 dormant customers have never been messaged.</td></tr>
+        <tr><td><b>Email</b></td><td class="crit">✕ never switched on</td><td class="num">₹0</td><td>Bitespeed carries email and seven journeys were built with email steps, all left in Draft. 24,798 customer emails sit on file unused. No new platform is needed to start.</td></tr>
+        <tr><td><b>KwikPass identification (GoKwik)</b></td><td class="crit">✕ running, never used</td><td class="num">₹0</td><td>43,306 shoppers identified between 1 June and 26 July. GoKwik's own report shows zero messages sent and ₹0 of impacted sales.</td></tr>
+        <tr><td><b>Nitro identification</b></td><td class="crit">✕ running, never used</td><td class="num">₹0</td><td>A second tool doing the same job as KwikPass, live on the site alongside it. Nothing reads it either. One of the two should be shut down and the other put to work.</td></tr>
+        <tr><td><b>Popup (Bitespeed Opt-In Tools)</b></td><td class="crit">✕ nothing live</td><td class="num">₹0</td><td>Panel-verified: 0 live opt-in tools, 0 views, 0 signups, ever. The only entry is a WhatsApp chat widget, switched off. The popup script loads on the site but no popup is configured.</td></tr>
+        <tr><td><b>Voice calling (Bitespeed)</b></td><td class="good-text">✅ live</td><td class="num">₹1,424</td><td>A calling journey recovers abandoned checkouts and earns 6.3% of retention revenue. Running quietly, worth naming as a real channel.</td></tr>
+        <tr><td><b>SMS</b></td><td class="crit">✕ not running</td><td class="num">₹0</td><td>Evaluate after WhatsApp and email carry the base load.</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Brand context</h2><span class="kicker">who this is, verified on the live site and press, 27 July 2026</span></div>
+    <ul class="pts">
+      <li><b>Alite is Leeford Healthcare's skincare play.</b> Leeford: Ludhiana pharma, ₹1,730 crore revenue in FY25, founder and managing director Amit Gupta; director Sidhant Gupta fronts the Alite push. Pharma-backed positioning: clinically tested, visible improvement claimed in 48 to 72 hours.</li>
+      <li><b>The catalog is 100% replenishable.</b> 21 products, all consumables: face washes ₹99 to 449, anti-acne gel and spot cream ₹249 to 449, soap five-packs ₹319 to 699, and ten combo packs that dominate the best-seller tags. Every buyer is a refill candidate.</li>
+      <li><b>The store already runs a free-gift mechanic</b> (a ₹0 neem face wash through KwikCart) and shoppable influencer video (Vizup). Marketplace presence on Amazon and Flipkart runs alongside D2C, aimed at Tier II and III India.</li>
+      <li><b>Reviews polarize the classic acne way:</b> the face wash earns "deep cleansing, works fast" praise while the gel collects both "cleared acne overnight" and "waste of money". Education and expectation-setting are not optional in this category; they are the retention product itself.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>What is genuinely good</h2><span class="kicker">the foundation is stronger than the numbers look</span></div>
+    <ul class="pts">
+      <li><b>The product brings people back by itself.</b> Relaunch repeaters return in a median of 8 days, and July repeat share hit 22.6% of revenue with almost no machinery pushing it.</li>
+      <li><b>Capture at checkout is complete.</b> Every one of the 2,792 relaunch buyers has an email on file.</li>
+      <li><b>The journey set went live fast and broad.</b> 25 journeys in under two weeks covering churn, cart, checkout, browse, COD and education. The frame is right; it needs volume and fixes, not a rebuild.</li>
+      <li><b>Win-back is already proven.</b> The 90-day churn journey converted 24 orders at ₹11,047 from its first 3,487 recipients. The same play against the full 29,225-customer dormant pool is the single biggest lever in this audit.</li>
+      <li><b>Most of the missing machine is already built.</b> Nineteen journeys sit in Draft, including a seven-message Welcome flow, a Reordering flow and a Cross Sell flow, with the email versions built too. This is switch-on work, not build-from-scratch work.</li>
+      <li><b>Order value is up.</b> July average order value is ₹429 against ₹261 in the old era: the relaunch sells better baskets.</li>
+    </ul>
+  </div>
+
+  <div class="flag"><b>The core problem in one line:</b> 90 of every 100 relaunch orders come from new buyers, while 29,225 past customers, 29,787 subscribed prospects and 43,306 identified shoppers all sit unmessaged, and two separate tools are being paid to identify those shoppers while neither one feeds a flow or a campaign. Every rupee of growth is being bought new while assets that are already paid for sit idle.</div>
+</section>
+
+<!-- ========== VIEW 2 · DEEP ANALYSIS ========== -->
+<section class="view" id="v4" data-g="g2">
+  <h1>Cohort-level analysis</h1>
+  <p class="kicker">Shopify sales export, full history: 37,149 valid orders after removing 4,854 cancellations (2,801 netted reversals + 2,053 voided orders that never shipped). Customer key = email, else name. Revenue on order-created basis.</p>
+  <div class="tiles">
+    <div class="tile"><div class="v">32,046</div><div class="l">customers (bought at least once)</div></div>
+    <div class="tile hot"><div class="v">29,225</div><div class="l">dormant: no order in 180+ days (91% of all customers)</div></div>
+    <div class="tile"><div class="v">24,798</div><div class="l">dormant customers with an email on file</div></div>
+    <div class="tile warn"><div class="v">11.58%</div><div class="l">lifetime repeat rate: 1x 28,334 · 2x 2,838 · 3x 604 · 4x+ 270</div></div>
+    <div class="tile good"><div class="v">11 days</div><div class="l">lifetime median time to 2nd order (8 days in the relaunch era)</div></div>
+    <div class="tile"><div class="v">₹1.01 Cr</div><div class="l">lifetime revenue · average order ₹272</div></div>
+    <div class="tile"><div class="v">37,149</div><div class="l">valid orders in the full history</div></div>
+    <div class="tile"><div class="v">25,095</div><div class="l">prospects on the Bitespeed list who have never purchased (panel segment, refreshed 25 July)</div></div>
+    <div class="tile hot"><div class="v">29,787</div><div class="l">prospects who never bought and are subscribed, so they can be messaged today (Bitespeed segment, 27 July)</div></div>
+  </div>
+  <div class="card">
+    <div class="cardhead"><h2>The subscriber list, as the platform sees it</h2><span class="kicker">Bitespeed panel segments, each with its own refresh date. These count subscribers, not customers, and are the platform's own figures rather than the order file.</span></div>
+    <p class="note" style="margin-top:0">How to read one row: 30,341 subscribers had purchased at least once when that segment last refreshed on 16 July.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Panel segment</th><th class="num">People</th><th class="num">Refreshed</th></tr></thead>
+      <tbody>
+        <tr><td>All Subscribers (the whole list)</td><td class="num">55,435</td><td class="num">16 Jul</td></tr>
+        <tr><td>Purchased at least once</td><td class="num">30,341</td><td class="num">16 Jul</td></tr>
+        <tr><td>Never purchased</td><td class="num">25,095</td><td class="num">25 Jul</td></tr>
+        <tr><td>Exactly one order</td><td class="num">26,921</td><td class="num">16 Jul</td></tr>
+        <tr><td>Exactly two orders</td><td class="num">2,667</td><td class="num">16 Jul</td></tr>
+        <tr><td>Purchased more than once</td><td class="num">3,420</td><td class="num">21 Jul</td></tr>
+        <tr><td>Ordered in the last 90 days</td><td class="num">1,359</td><td class="num">16 Jul</td></tr>
+        <tr><td><b>Never purchased and subscribed</b></td><td class="num">29,787</td><td class="num">27 Jul</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Of the 55,435 subscribers, roughly 55 in every 100 have bought and 45 have not, which is a healthy shape to work with, and <b>29,787 of the non-buyers are subscribed and messageable today without capturing anyone new</b>. Three cautions before anyone quotes these numbers. They disagree slightly with the order file (the platform counts 30,341 buyers against 32,046 in the export). One segment, "not purchased in the last 90 days", reads 59,303 which is larger than the whole list, so it needs rebuilding before it is used to send anything. And the subscribed-prospect count of 29,787 is larger than the platform's own "never purchased" count of 25,095, which means the two are built on different definitions; settle which one drives sending before the first campaign goes out. Each segment also refreshes on its own date rather than live.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>The two eras</h2><span class="kicker">this account is really two businesses with a fifteen-month gap between them</span></div>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Era</th><th class="num">Orders</th><th class="num">Revenue</th><th class="num">Customers gained</th><th class="num">Avg order value</th></tr></thead>
+      <tbody>
+        <tr><td>Old era · Sep 2024 to Jan 2025</td><td class="num">33,156</td><td class="num">₹86.6L</td><td class="num">28,846</td><td class="num">₹261</td></tr>
+        <tr><td>Quiet · Feb 2025 to Apr 2026</td><td class="num">817</td><td class="num">₹2.2L</td><td class="num">·</td><td class="num">·</td></tr>
+        <tr><td>Relaunch · May to 27 Jul 2026</td><td class="num">3,176</td><td class="num">₹12.4L</td><td class="num">2,733 new</td><td class="num">₹392</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Peak month ever: December 2024, 12,418 orders and ₹32.9 lakh. Only 59 old-era customers (2.1% of relaunch buyers) have bought again since the relaunch, bringing ₹31,017. The other 97.9% of relaunch revenue is newly acquired.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Customers by value · the customer grid</h2><span class="kicker">from the order export; buckets sum to 32,046 customers and ₹1.01 Cr exactly</span></div>
+    <p class="note" style="margin-top:0">How to read one row: 792 customers bought 3 or more times but have been quiet for over 120 days; they are 2.5 of every 100 customers and their lifetime spending was ₹8.26 lakh, 8.2 of every ₹100 the store ever made.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Segment</th><th>Rule</th><th class="num">Customers</th><th class="num">Share</th><th class="num">Lifetime revenue</th><th class="num">Rev share</th></tr></thead>
+      <tbody>
+        <tr><td class="good-text">VIP active</td><td>3+ orders, bought in last 120d</td><td class="num">82</td><td class="num">0.3%</td><td class="num">₹1.17L</td><td class="num">1.2%</td></tr>
+        <tr><td class="warn">VIP lapsed</td><td>3+ orders, quiet 120d+</td><td class="num">792</td><td class="num">2.5%</td><td class="num">₹8.26L</td><td class="num">8.2%</td></tr>
+        <tr><td class="good-text">Loyal active</td><td>2 orders, bought in last 90d</td><td class="num">280</td><td class="num">0.9%</td><td class="num">₹2.19L</td><td class="num">2.2%</td></tr>
+        <tr><td class="warn">Loyal at risk</td><td>2 orders, quiet 90d+</td><td class="num">2,558</td><td class="num">8.0%</td><td class="num">₹14.09L</td><td class="num">13.9%</td></tr>
+        <tr><td>New</td><td>1 order, last 30d</td><td class="num">1,104</td><td class="num">3.4%</td><td class="num">₹4.49L</td><td class="num">4.4%</td></tr>
+        <tr><td>Promising</td><td>1 order, 31-90d ago</td><td class="num">1,334</td><td class="num">4.2%</td><td class="num">₹4.90L</td><td class="num">4.8%</td></tr>
+        <tr><td>Worth saving</td><td>1 order, 91-180d ago</td><td class="num">14</td><td class="num">0.0%</td><td class="num">₹0.07L</td><td class="num">0.1%</td></tr>
+        <tr><td class="crit">Sleeping</td><td>1 order, 180d+ ago</td><td class="num">25,882</td><td class="num">80.8%</td><td class="num">₹66.02L</td><td class="num">65.2%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">The shape is extreme because of the shutdown: 874 three-plus-order customers exist (VIPs of the old era) and 792 of them are lapsed. The 25,882 sleeping one-timers spent ₹66 lakh once and were never spoken to again. Average historical spend across the dormant pool is ₹302.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>First, second and third orders, month on month</h2><span class="kicker">every order classified by whether it was that customer's 1st, 2nd, 3rd or 4th+ purchase</span></div>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Month</th><th class="num">1st orders</th><th class="num">2nd orders</th><th class="num">3rd orders</th><th class="num">4th+ orders</th></tr></thead>
+      <tbody>
+        <tr><td>May 2026</td><td class="num">353</td><td class="num">15</td><td class="num">4</td><td class="num">3</td></tr>
+        <tr><td>Jun 2026</td><td class="num">1,426</td><td class="num">144</td><td class="num">34</td><td class="num">10</td></tr>
+        <tr><td>Jul (to 27)</td><td class="num">954</td><td class="num good-text">181</td><td class="num good-text">39</td><td class="num">13</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Second orders are compounding: 15 in May, 144 in June, 181 in July with four days still to run. Lifetime distribution: 1x 28,334 · 2x 2,838 · 3x 604 · 4x+ 270. A repeat customer spends ₹693 lifetime against ₹266 for a one-timer, 2.6 times more.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Repeat, cohort over cohort</h2><span class="kicker">% of each first-order month's customers placing a 2nd order within 30 / 60 / 90 days</span></div>
+    <p class="note" style="margin-top:0">How to read one row: of the 1,426 people whose first order was in June 2026, 12.7 of every 100 bought again within 30 days, and 13.6 within 60 days. An asterisk means the cohort has not lived that long yet.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>First-order month</th><th class="num">Cohort size</th><th class="num">by 30d</th><th class="num">by 60d</th><th class="num">by 90d</th></tr></thead>
+      <tbody>
+        <tr><td>Oct 2024</td><td class="num">4,474</td><td class="num">9.9%</td><td class="num">13.0%</td><td class="num">14.5%</td></tr>
+        <tr><td>Nov 2024</td><td class="num">3,569</td><td class="num">11.3%</td><td class="num">15.2%</td><td class="num good-text">15.8%</td></tr>
+        <tr><td>Dec 2024</td><td class="num">10,622</td><td class="num">11.1%</td><td class="num">12.7%</td><td class="num">12.9%</td></tr>
+        <tr><td>Jan 2025</td><td class="num">10,171</td><td class="num crit">6.4%</td><td class="num crit">6.9%</td><td class="num crit">7.0%</td></tr>
+        <tr><td>May 2026</td><td class="num">353</td><td class="num">6.8%</td><td class="num">9.9%</td><td class="num">10.5% *</td></tr>
+        <tr><td>Jun 2026</td><td class="num">1,426</td><td class="num good-text">12.7%</td><td class="num">13.6% *</td><td class="num">13.6% *</td></tr>
+        <tr><td>Jul 2026</td><td class="num">954</td><td class="num">7.2% *</td><td class="num">7.2% *</td><td class="num">7.2% *</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">* cohort not yet mature at that window. Two readings: the January 2025 cohort collapsed to 7.0% because the store shut a month after they arrived, proof of what silence does. The June 2026 cohort already matches the best old-era months at 12.7% by day 30, and most of the repeat lands inside the first month, so the rebuy window is short and the cross-sell must fire inside it.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Where the retention is · first product bought, and who comes back</h2><span class="kicker">relaunch era only (1 May to 27 July 2026), 3,174 orders with product lines from the order export. Older orders carry no product lines because those items are no longer in the catalog.</span></div>
+    <p class="note" style="margin-top:0">How to read one row: 1,425 people bought the Anti-Acne Gel in their first order, and of every 100 of them, 11.2 placed a second order, typically 7 days later.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>First product bought</th><th class="num">First-time buyers</th><th class="num">Out of 100, buy again</th><th class="num">Median days to reorder</th></tr></thead>
+      <tbody>
+        <tr><td><b>Anti-Acne Gel</b> <span class="kicker">the hero</span></td><td class="num">1,425</td><td class="num">11.2</td><td class="num">7</td></tr>
+        <tr><td><b>Spots Reduction Cream</b> <span class="good-text">(best repeater)</span></td><td class="num">433</td><td class="num good-text">13.9</td><td class="num">7.5</td></tr>
+        <tr><td>Anti-Acne Face Wash</td><td class="num">322</td><td class="num">9.9</td><td class="num">6.5</td></tr>
+        <tr><td>Oil Control Face Wash</td><td class="num">248</td><td class="num">12.1</td><td class="num">9</td></tr>
+        <tr><td>Anti-Acne Cleanse and Treat Combo</td><td class="num">196</td><td class="num">8.7</td><td class="num">9</td></tr>
+        <tr><td>Anti-Acne Foaming Face Wash</td><td class="num">161</td><td class="num">10.6</td><td class="num">29</td></tr>
+        <tr><td>Anti-Acne Treatment Combo</td><td class="num">58</td><td class="num">10.3</td><td class="num">7</td></tr>
+        <tr><td>Advanced Anti-Acne Combo</td><td class="num">45</td><td class="num">11.1</td><td class="num">28</td></tr>
+        <tr><td>Anti-Acne Combo</td><td class="num">44</td><td class="num crit">0.0</td><td class="num">·</td></tr>
+        <tr><td>Neem and Aloe Vera Face Wash 70g</td><td class="num">39</td><td class="num">5.1</td><td class="num">4.5</td></tr>
+        <tr><td>Anti-Acne Soap Pack of 5</td><td class="num">35</td><td class="num">5.7</td><td class="num">3</td></tr>
+      </tbody>
+    </table></div>
+    <div class="flag"><b>The key product finding:</b> the Anti-Acne Gel is half the business (1,425 of 2,792 first-time buyers) and it reorders in 7 days, but the Spots Reduction Cream retains best at 13.9 of every 100 buyers. The five cross-sell journeys built around these products have not sent anything in their first 11 days, so the routine ladder is not being sold yet.</div>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>When the second order actually happens</h2><span class="kicker">312 relaunch-era customers who placed a second order, counted from the day of their first</span></div>
+    <p class="note" style="margin-top:0">How to read one row: by day 10 after their first order, 190 of the 312 people who came back had already done so, which is 61 of every 100.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Days after the first order</th><th class="num">Repeat buyers by then</th><th class="num">Share of all repeat buyers</th></tr></thead>
+      <tbody>
+        <tr><td>By day 7</td><td class="num">150</td><td class="num good-text">48%</td></tr>
+        <tr><td>By day 10</td><td class="num">190</td><td class="num good-text">61%</td></tr>
+        <tr><td>By day 14</td><td class="num">221</td><td class="num">71%</td></tr>
+        <tr><td>By day 17</td><td class="num">240</td><td class="num">77%</td></tr>
+        <tr><td>By day 20 (when the cross-sell fires)</td><td class="num">256</td><td class="num crit">82%</td></tr>
+        <tr><td>By day 30</td><td class="num">283</td><td class="num">91%</td></tr>
+      </tbody>
+    </table></div>
+    <div class="flag"><b>The cross-sell journeys are timed to arrive after the decision has been made.</b> They fire 20 days after purchase, and by day 20 more than four in every five people who were going to reorder already have. Moving the delay to day 7 to 10 puts the message in front of roughly half of them while they are still deciding. This is a settings change, not a rebuild.</div>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Cross-sell · what the second order actually is</h2><span class="kicker">311 repeat customers whose first and second orders both carry product lines</span></div>
+    <div class="split"><span style="width:47%;background:var(--seq700)">Same product again 47%</span><span style="width:53%;background:var(--accent)">A different product 53%</span></div>
+    <p class="note" style="margin-top:0">How to read one row: 26 customers whose first order was the Spots Reduction Cream came back for the Anti-Acne Gel.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>First order → second order</th><th class="num">Customers</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td>Anti-Acne Gel → Anti-Acne Gel</td><td class="num">91</td><td>refill</td></tr>
+        <tr><td>Spots Reduction Cream → Anti-Acne Gel</td><td class="num">26</td><td>cross-sell</td></tr>
+        <tr><td>Spots Reduction Cream → Spots Reduction Cream</td><td class="num">22</td><td>refill</td></tr>
+        <tr><td>Anti-Acne Gel → Spots Reduction Cream</td><td class="num">21</td><td>cross-sell</td></tr>
+        <tr><td>Anti-Acne Gel → Anti-Acne Cleanse and Treat Combo</td><td class="num">19</td><td>upsell to combo</td></tr>
+        <tr><td>Anti-Acne Gel → Anti-Acne Face Wash</td><td class="num">18</td><td>cross-sell</td></tr>
+        <tr><td>Anti-Acne Face Wash → Anti-Acne Gel</td><td class="num">12</td><td>cross-sell</td></tr>
+        <tr><td>Anti-Acne Face Wash → Anti-Acne Face Wash</td><td class="num">11</td><td>refill</td></tr>
+      </tbody>
+    </table></div>
+    <div class="flag"><b>Cross-sell is already happening on its own, and the flows built for it will arrive too late to help.</b> More than half of second orders are a different product, the gel and the cream trade customers in both directions, and 19 people upgraded from the gel to a combo unprompted. The five cross-sell journeys fire 20 days after purchase, by which point 82 of every 100 repeat buyers have already reordered. Only 8.7 of every 100 orders contain more than one product and only 15.2 contain a combo, so basket size is the other half of the opportunity.</div>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Cash on delivery and cancellations</h2><span class="kicker">the leak that runs before retention even starts</span></div>
+    <div class="tiles">
+      <div class="tile"><div class="v">60.5%</div><div class="l">of relaunch orders are cash on delivery (81.9% lifetime)</div></div>
+      <div class="tile warn"><div class="v">17.4%</div><div class="l">of relaunch orders cancelled overall (669 of 3,845 placed), worth ₹2.16 lakh</div></div>
+      <div class="tile good"><div class="v">13.0%</div><div class="l">July cancellation rate, down from 32.1% in May: this is getting better fast</div></div>
+    </div>
+    <p class="note" style="margin-top:12px">How to read one row: in July 1,364 orders were placed and 177 of them were cancelled, which is 13.0 of every 100.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Month</th><th class="num">Orders placed</th><th class="num">Cancelled</th><th class="num">Cancellation rate</th></tr></thead>
+      <tbody>
+        <tr><td>May 2026</td><td class="num">552</td><td class="num">177</td><td class="num crit">32.1%</td></tr>
+        <tr><td>Jun 2026</td><td class="num">1,929</td><td class="num">315</td><td class="num warn">16.3%</td></tr>
+        <tr><td>Jul 2026 (to 27)</td><td class="num">1,364</td><td class="num">177</td><td class="num good-text">13.0%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">The relaunch opened badly and has been fixing itself: a third of May's orders never completed, against one in eight in July. That is still above the 11.6% lifetime rate, so there is more to win. The two journeys built for this leak are not helping yet: COD Confirmation is read by 61.7 of every 100 people but records no clicks at all, and COD to Prepaid is clicked by 19.4 and records no conversions. Whether that is broken buttons or missing tracking has to be settled in the panel, because at 60 of every 100 orders being cash on delivery this is a first-order revenue item, not hygiene.</p>
+  </div>
+</section>
+
+<!-- ========== VIEW 3 · EMAIL ========== -->
+<section class="view" id="v5" data-g="g4">
+  <h1>Email <span style="font-size:14px;color:var(--muted)">· built inside Bitespeed, never switched on</span></h1>
+  <p class="kicker">Panel-verified: email revenue is a measured ₹0, and seven journeys were built with email steps in them and left in Draft.</p>
+  <div class="tiles">
+    <div class="tile hot"><div class="v">₹0</div><div class="l">email revenue, all time, measured in the panel</div></div>
+    <div class="tile warn"><div class="v">7</div><div class="l">journeys already built with email steps, all sitting in Draft</div></div>
+    <div class="tile"><div class="v">24,798</div><div class="l">dormant customers with an email on file, unreached today</div></div>
+    <div class="tile"><div class="v">2,792</div><div class="l">relaunch buyers, every one with an email captured</div></div>
+  </div>
+  <div class="flag win"><b>No new platform is needed to start.</b> Bitespeed already carries email as a channel, and the team already built the WhatsApp-plus-email versions of Welcome, Cart Abandonment, Browse Abandonment, Reordering, Cross Sell, Order Placed and Review. The work is to review, fix and publish them, not to buy and integrate something new.</div>
+  <div class="card">
+    <div class="cardhead"><h2>Why email carries the dormant base</h2></div>
+    <ul class="pts">
+      <li><b>Reaching 29,225 dormant people on WhatsApp costs real money per message; email costs almost nothing.</b> Email is the economic first wave, WhatsApp the follow-up for the people who engage with it.</li>
+      <li><b>Education needs somewhere longer than a WhatsApp message.</b> Acne treatment is a routine: how to use it, what weeks one to four look like, when to reorder. Two short "how to use" journeys carry all of that alone today.</li>
+      <li><b>Start clean, not loud.</b> Warm up on the most recent buyers first, then the two-time customers, then the sleeping base in batches. A cold blast to 24,798 addresses on day one would land in spam and burn the asset.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== VIEW 4 · WHATSAPP ========== -->
+<section class="view" id="v6" data-g="g5">
+  <h1>WhatsApp <span style="font-size:14px;color:var(--muted)">· Bitespeed</span></h1>
+  <p class="kicker">Journey performance from the Bitespeed journeys export; the Draft list, the channel split and the monthly revenue are from the Bitespeed panel, verified 27 July 2026. Lifetime totals run from each journey's go-live date (13 to 25 July 2026). Revenue is Bitespeed-attributed and rounded to the nearest rupee, so a column can differ by ₹1 from its parts.</p>
+  <div class="tiles">
+    <div class="tile"><div class="v">₹21,321</div><div class="l">WhatsApp journey revenue in the first two weeks (the voice journey adds ₹1,424 on top)</div></div>
+    <div class="tile"><div class="v">5 Aug</div><div class="l">when the cross-sell journeys are first due to send: a 20-day delay from a 16 July launch, so their zeros are expected</div></div>
+    <div class="tile hot"><div class="v">₹0</div><div class="l">campaign revenue: no broadcast has ever been sent</div></div>
+    <div class="tile"><div class="v">47.9%</div><div class="l">of 9,085 journey recipients read a message (4,352 reads; a person in two journeys counts twice; per-journey rates in the table use delivered as the base)</div></div>
+    <div class="tile"><div class="v">4.7%</div><div class="l">of all recipients clicked (430 clicks)</div></div>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Trigger check · what actually fires</h2><span class="kicker">verified against recipient counts in the export, not against journey names</span></div>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Journey group</th><th>Expectation</th><th>What the numbers say</th></tr></thead>
+      <tbody>
+        <tr><td><b>90 Days churn</b></td><td>fires for customers 90 days after their last order</td><td class="good-text">Fires at volume: 3,487 recipients in two weeks. This is the dormant old base flowing through, and it converts (24 orders).</td></tr>
+        <tr><td><b>Checkout Abandonment, the two of them</b></td><td>one journey per abandoned checkout</td><td class="warn">One is WhatsApp (360 recipients, ₹4,551) and the other is a <b>voice call</b> (359 recipients, ₹1,424, matching the panel's Calling channel to the rupee). Both fire on the same abandonment, so an abandoner gets a message and a phone call. That is a deliberate double-touch worth keeping, but it should be sequenced (message first, call only if no click) rather than run blind.</td></tr>
+        <tr><td><b>Product refill</b></td><td>fires a set number of days after a purchase</td><td class="warn">No sends yet, but it has only been live since 13 July, which is 14 days. If its wait step is longer than that, zero is exactly what you would expect and nothing is wrong. Open the canvas, read the delay, and set it to the measured rebuy window before judging it.</td></tr>
+        <tr><td><b>Cross-sell set (5 journeys)</b></td><td>fires 20 days after buying the anchor product</td><td class="good-text">Nothing is wrong. The delay is 20 days and they went live on 16 July, so the first sends are not due until about 5 August. The zeros simply mean the clock has not run out yet.</td></tr>
+        <tr><td><b>COD set</b></td><td>confirm the order, convert to prepaid</td><td class="warn">COD Confirmation reaches 1,864 and is read by 61.7%, but records 0 clicks; COD to Prepaid is read by 87% and clicked by 19.4% yet records 0 conversions. Either the buttons are broken or conversion tracking is not wired.</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Journey performance · every journey with recipients</h2><span class="kicker">export snapshot 27 July 2026; journeys live 2 to 14 days</span></div>
+    <p class="note" style="margin-top:0">How to read one row: the 90 Days churn journey reached 3,487 people, 67.4 of every 100 read it, 5.7 clicked, and it produced 24 orders worth ₹11,047.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Journey</th><th class="num">Recipients</th><th class="num">Read %</th><th class="num">Click %</th><th class="num">Orders</th><th class="num">Revenue ₹</th></tr></thead>
+      <tbody>
+        <tr><td>90 Days churn</td><td class="num">3,487</td><td class="num">67.4</td><td class="num">5.7</td><td class="num good-text">24</td><td class="num good-text">11,047</td></tr>
+        <tr><td>Checkout Abandonment (WhatsApp)</td><td class="num">360</td><td class="num">72.4</td><td class="num">20.5</td><td class="num">7</td><td class="num">4,551</td></tr>
+        <tr><td>Cart Abandonment</td><td class="num">136</td><td class="num">74.8</td><td class="num">15.9</td><td class="num">6</td><td class="num">3,761</td></tr>
+        <tr><td>Browse Abandonment</td><td class="num">204</td><td class="num">76.9</td><td class="num">10.9</td><td class="num">3</td><td class="num">1,512</td></tr>
+        <tr><td>Checkout Abandonment (voice call)</td><td class="num">359</td><td class="num">57.8</td><td class="num">11.3</td><td class="num">4</td><td class="num">1,424</td></tr>
+        <tr><td>How to use anti-acne gel</td><td class="num">131</td><td class="num">60.0</td><td class="num">0</td><td class="num">1</td><td class="num">449</td></tr>
+        <tr><td>COD Confirmation</td><td class="num">1,864</td><td class="num">61.7</td><td class="num crit">0</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Order Cancelled</td><td class="num">900</td><td class="num">63.5</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Order Delivered</td><td class="num">665</td><td class="num">72.1</td><td class="num">8.8</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Product review</td><td class="num">264</td><td class="num">55.3</td><td class="num">4.8</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>COD to Prepaid</td><td class="num">248</td><td class="num">87.1</td><td class="num good-text">19.4</td><td class="num crit">0</td><td class="num">0</td></tr>
+        <tr><td>Shipment Update</td><td class="num">206</td><td class="num">71.9</td><td class="num good-text">30.2</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Order Placed Prepaid</td><td class="num">166</td><td class="num">83.3</td><td class="num good-text">36.5</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Anti Acne Gel (product journey)</td><td class="num">29</td><td class="num">81.5</td><td class="num">7.4</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Spots Reduction Cream (product journey)</td><td class="num">28</td><td class="num">72.7</td><td class="num">13.6</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>How to use facewash</td><td class="num">23</td><td class="num">78.3</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Anti Acne Face Wash (product journey)</td><td class="num">10</td><td class="num">100</td><td class="num">14.3</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Anti Acne Treatment combo (product journey)</td><td class="num">3</td><td class="num">100</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Anti acne cleanse (product journey)</td><td class="num">2</td><td class="num">50</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Six live journeys have not sent anything yet and are not shown: Product refill (live 13 July) and the five cross-sell journeys for the anti-acne gel, foaming face wash, spot reduction, anti-acne face wash and oil control face wash (all live 16 July, firing 20 days after purchase, so first due about 5 August). Every journey in this account is between 2 and 14 days old, so a zero here means the delay has not elapsed yet, not that anything is broken. Reads are strong everywhere (55 to 87 of every 100 delivered), so deliverability and audience quality are not the constraint; the open questions are the wait-step delays and the missing conversion wiring. Panel journey conversion rate across everything is 0.69%.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>What is missing on WhatsApp</h2></div>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Mandatory piece</th><th>Status</th><th>Note</th></tr></thead>
+      <tbody>
+        <tr><td><b>Welcome flow for new signups</b></td><td class="warn">⚠ built, left in Draft</td><td>Panel-verified: "Welcome - WA" (4 messages) and "Welcome - WA + Email" (7 messages) were built on 16 June and never published. There is also nothing to feed them, because no popup is live.</td></tr>
+        <tr><td><b>Replenishment</b></td><td class="warn">⚠ live 14 days, no sends yet</td><td>Product refill has not fired yet, which its 14 days live may fully explain, while "Reordering - WA" and "Reordering - WA + Email" sit in Draft. Read the delay, set it against the measured rebuy window, and publish one of the Draft versions as the email half.</td></tr>
+        <tr><td><b>Cross-sell</b></td><td class="warn">⚠ built, but timed too late</td><td>The five journeys are live and healthy; they fire 20 days after purchase, so nothing sends until about 5 August. The problem is the timing, not the build: 82 of every 100 repeat buyers have already reordered by day 20.</td></tr>
+        <tr><td><b>Campaigns</b></td><td class="crit">✕ never</td><td>No broadcast calendar. The dormant base has never received a message.</td></tr>
+        <tr><td><b>Win-back beyond 90 days</b></td><td class="warn">⚠ partial</td><td>90 Days churn works, but the 180-day-plus pool (29,225 people) needs its own wave with a comeback offer, not a churn nudge.</td></tr>
+      </tbody>
+    </table></div>
+    
+  </div>
+
+  
+</section>
+
+<!-- ========== VIEW 5 · POPUP ========== -->
+<section class="view" id="v9" data-g="g6">
+  <h1>Capture <span style="font-size:14px;color:var(--muted)">· KwikPass, Nitro and the Bitespeed popup</span></h1>
+  <p class="kicker">Three capture layers run on this store. Two of them, KwikPass and Nitro, do the same job and neither feeds anything. The third, the Bitespeed popup, collects nothing at all. KwikPass figures are from the GoKwik export for 1 June to 26 July 2026; Bitespeed figures are panel-verified on 27 July 2026; Nitro is confirmed live in the site's code with its numbers not yet supplied.</p>
+  <div class="tiles">
+    <div class="tile hot"><div class="v">43,306</div><div class="l">shoppers KwikPass identified in under two months</div></div>
+    <div class="tile hot"><div class="v">0</div><div class="l">messages ever sent to them, by GoKwik's own report</div></div>
+    <div class="tile hot"><div class="v">₹0</div><div class="l">revenue attributed to identification, because nothing was ever sent</div></div>
+    <div class="tile hot"><div class="v">0</div><div class="l">live Bitespeed opt-in tools: 0 views and 0 signups, ever</div></div>
+  </div>
+  <div class="flag"><b>The main problem, in one line: two tools are doing the same job and neither one feeds anything.</b> Alite runs KwikPass and Nitro side by side, both identifying anonymous visitors, both live on the site today. Paying twice to answer the same question would still be defensible if the answer were being used. It is not: no flow and no campaign reads either one. Shut one down, and put the survivor's data to work in the flows and campaigns.</div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Two identification tools, one job</h2><span class="kicker">both verified live in the site's own code on 27 July 2026</span></div>
+    <p class="note" style="margin-top:0">How to read one row: KwikPass is live on the site, identified 43,306 shoppers between 1 June and 26 July, and none of that data reaches a flow or a campaign.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Tool</th><th>Live on site</th><th class="num">Shoppers identified</th><th>Feeding flows or campaigns</th></tr></thead>
+      <tbody>
+        <tr><td><b>KwikPass (GoKwik)</b></td><td class="good-text">Yes</td><td class="num">43,306</td><td class="crit">No. Zero messages, ₹0 attributed.</td></tr>
+        <tr><td><b>Nitro</b></td><td class="good-text">Yes</td><td class="num warn">not yet supplied</td><td class="crit">No. Nothing reads it either.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="flag"><b>The decision, and how to make it:</b> keep the tool that identifies more people, carries the better phone and email coverage, and can push an audience straight into Bitespeed. Turn the other one off. The numbers needed to choose are KwikPass's 43,306 against Nitro's own identified and converted counts, which have not been pulled yet. Whichever survives, the same day it is chosen its audience should be wired into the welcome and browse-recovery journeys, because identification that nobody messages is a cost with no return.</div>
+  </div>
+
+  <div class="flag"><b>What the duplication is costing:</b> KwikPass alone already knows who 43,306 of these visitors are, and GoKwik's own value-delivery report shows zero messages sent, zero website landings, zero orders placed and ₹0 of impacted sales against every one of those identifications. The hardest part of retention, knowing who the anonymous visitor is, is solved twice over and used neither time.</div>
+
+  <div class="card">
+    <div class="cardhead"><h2>The capture funnel, 1 June to 26 July 2026</h2><span class="kicker">GoKwik KwikPass export, Shopify sessions and the Shopify order file, all for the same window</span></div>
+    <p class="note" style="margin-top:0">How to read one row: KwikPass showed its marketing popup 367,023 times, which is 38 of every 100 sessions, and 2,823 people completed a login. Rates in this table are against sessions unless the row says otherwise.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Stage</th><th class="num">Count</th><th class="num">Rate</th><th>What it tells us</th></tr></thead>
+      <tbody>
+        <tr><td>Visitor sessions on the site</td><td class="num">966,846</td><td class="num">·</td><td>Shopify sessions for the window: all of June plus 26 of July's 27 days so far. Traffic more than doubled between the two months.</td></tr>
+        <tr><td>People behind those sessions</td><td class="num">about 672,000</td><td class="num">·</td><td>KwikPass identifies 43,306 at a stated rate of 6.44%, which implies a base of roughly 672,000. That is 1.4 sessions per person against Shopify's session count, so KwikPass appears to measure people rather than visits. Worth confirming with GoKwik before the figure is quoted outside the team.</td></tr>
+        <tr><td>Marketing popup shown</td><td class="num">367,023</td><td class="num">38%</td><td class="warn">It appears on only 38 of every 100 sessions, so nearly two thirds of visits are never asked anything at all.</td></tr>
+        <tr><td><b>Shoppers identified by KwikPass</b></td><td class="num">43,306</td><td class="num">4.5%</td><td>Known people, reachable in principle, sitting completely unused. The rate here is against sessions; against people it is the 6.4% KwikPass reports.</td></tr>
+        <tr><td>Logins started</td><td class="num">3,496</td><td class="num">0.4%</td><td>Of everyone shown the marketing popup, only 1 in 100 even begins.</td></tr>
+        <tr><td>Logins completed</td><td class="num">2,823</td><td class="num">0.3%</td><td>0.8 of every 100 people shown the popup. Once someone starts, 8 of every 10 finish, so the login step itself is not the problem. Being asked at the wrong moment is.</td></tr>
+        <tr><td>Unique buyers in the same window</td><td class="num">2,456</td><td class="num">0.3%</td><td>0.3 of every 100 sessions, and 5.7 of every 100 identified shoppers. The second figure is a like-for-like comparison of the same period, not a matched attribution.</td></tr>
+        <tr><td>Orders placed</td><td class="num">2,795</td><td class="num">0.3%</td><td>₹10.96 lakh of store revenue in the window.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">The separate login modal, shown when a shopper chooses to sign in, converts 10.2 of every 100 opens against 0.8 for the marketing popup. Same login, same friction, thirteen times the completion rate, because the moment is right. That is the lesson for where and when to ask.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Two capture layers, side by side</h2></div>
+    <p class="note" style="margin-top:0">How to read one row: KwikPass identified 43,306 shoppers and none of them can be messaged today, because the identified audience has never been connected to anything that sends. All three counts cover the same window, 1 June to 26 July 2026.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Layer</th><th class="num">People captured</th><th>Can they be messaged today</th><th>The fix</th></tr></thead>
+      <tbody>
+        <tr><td><b>KwikPass (GoKwik)</b></td><td class="num">43,306</td><td class="crit">No. Zero messages sent, ₹0 impacted.</td><td>Get the identified audience flowing into Bitespeed, or switch on KwikPass messaging, so these people enter a welcome and a browse-recovery journey.</td></tr>
+        <tr><td><b>Bitespeed opt-in tools</b></td><td class="num crit">0</td><td class="crit">Nothing exists to capture with.</td><td>Build one popup with a first-order offer and publish the Draft Welcome journey the same day.</td></tr>
+        <tr><td><b>GoKwik checkout</b></td><td class="num">2,456</td><td class="good-text">Yes, these are the buyers</td><td>Working. Every buyer is captured, and all 2,792 relaunch-era buyers since May have an email on file.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="flag"><b>The order to fix them in:</b> connect the 43,306 first, because they already exist and cost nothing more to reach. Build the popup second, to grow the pool. The Draft Welcome journey serves both and is already written.</div>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>What this breaks downstream</h2></div>
+    <ul class="pts">
+      <li><b>The welcome flow has nothing to welcome.</b> A 7-step Welcome journey sits in Draft. With zero Bitespeed signups there was never anyone to send it to, while 43,306 identified shoppers went unspoken to on the other side of the wall.</li>
+      <li><b>Capture is buyer-only in practice.</b> All 2,792 relaunch buyers have an email on file, so checkout captures reliably. The messageable list therefore only grows when somebody buys, which is exactly backwards for a brand spending on television.</li>
+      <li><b>The list is already half prospects.</b> Bitespeed holds 25,095 people who never purchased against 30,341 who have, so the platform can hold and message prospects perfectly well. What is missing is the pipe from identification to messaging.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <div class="cardhead"><h2>What to build, in order</h2></div>
+    <ul class="pts">
+      <li><b>1 · Connect the 43,306 identified shoppers to something that sends.</b> They already exist and cost nothing more to acquire. Either sync the KwikPass identified audience into Bitespeed or switch on KwikPass messaging, and point them at a browse-recovery and welcome sequence.</li>
+      <li><b>2 · One popup, live this week.</b> Phone plus email, one clear first-order offer with a stated expiry, shown on the anti-acne gel and face wash pages where the traffic lands.</li>
+      <li><b>3 · Publish the Draft Welcome journey</b> the same day, so a new signup is answered within minutes and the offer is repeated with its deadline.</li>
+      <li><b>4 · Move the ask to the right moment.</b> The login modal completes at 10.2 of every 100 opens against 0.8 for the marketing popup. Ask when someone shows intent, not on arrival.</li>
+      <li><b>5 · Measure from today's numbers.</b> Identification rate 6.4%, login completion 0.8% of popup opens, and the share of identified shoppers who order become the running scoreboard.</li>
+    </ul>
+  </div>
+  <div class="pending"><b>One measurement still pending:</b> the KwikPass report run month by month. The current export returns 1 June to 26 July as a single total, so identifications and logins cannot yet be tracked against the monthly sessions that are already in hand.</div>
+</section>
+
+<!-- ========== VIEW 6 · THE PLAN ========== -->
+<section class="view" id="v8" data-g="g3">
+  <h1>The plan</h1>
+  <p class="kicker">Increase the retention revenue. Two phases: Phase 1, campaign to each part's segments and measure. Phase 2, automate what performs. Tick boxes as steps complete (saved in this browser).</p>
+  <div class="targets" style="grid-template-columns:1fr">
+    <div class="tgt">
+      <div class="lab">The one goal</div>
+      <div class="amt">4.5<small>%</small> <span class="arr">→</span> <span class="to">10-15<small>%</small></span> <span style="font-size:15px;color:var(--ink2)">of store revenue from retention</span></div>
+      <div class="sub">Measured on Bitespeed attribution. The fastest gains cost nothing to acquire: 29,225 dormant customers, 29,787 subscribed prospects and 43,306 identified shoppers, none of them ever messaged.</div>
+
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>How the goal was built</h2><span class="kicker">every line uses a rate Alite's own journeys have already produced. Nothing here is a benchmark from another brand.</span></div>
+    <p class="note" style="margin-top:0">How to read one row: the 90 Days churn journey earned ₹3.17 for every person it reached, so reaching all 29,225 dormant customers once is worth about ₹92,600, and spreading that over three months gives ₹15,000 to ₹31,000 a month depending on how much colder the older customers are.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Where the revenue comes from</th><th>The rate used, and where it came from</th><th class="num">Per month, low</th><th class="num">Per month, high</th></tr></thead>
+      <tbody>
+        <tr><td>Win-back of 29,225 dormant customers</td><td>₹3.17 per person reached, measured on the 90 Days churn journey (24 orders from 3,487 people, average order ₹460). Low assumes older customers convert at half that rate.</td><td class="num">₹15,400</td><td class="num">₹30,900</td></tr>
+        <tr><td>First order from 29,787 subscribed prospects</td><td class="warn">No measured rate exists, because they have never been messaged. Assumed at a quarter of the win-back rate, spread over three months.</td><td class="num">₹7,900</td><td class="num">₹7,900</td></tr>
+        <tr><td>Recovery flows: cart, checkout, voice, browse</td><td>These four earned ₹11,249 in their first 5 to 11 days live. Scaled to a full month at the same daily pace.</td><td class="num">₹30,700</td><td class="num">₹67,500</td></tr>
+        <tr><td><b>Total each month</b></td><td>against a July run rate of about ₹5.85 lakh, which is the ₹5.09 lakh taken in 27 days carried on at the same pace for a full month</td><td class="num"><b>₹54,000</b></td><td class="num"><b>₹1.06L</b></td></tr>
+        <tr><td><b>Retention share of store sales</b></td><td>where 4.5% stands today</td><td class="num"><b>9.2%</b></td><td class="num"><b>18.2%</b></td></tr>
+      </tbody>
+    </table></div>
+    <div class="flag win"><b>That is why the goal is 10 to 15 per cent in 90 days, not 20.</b> The arithmetic supports 9% at the cautious end and 18% at the optimistic end, so the goal sits in the middle of what Alite's own results already justify. Three things are deliberately left out of the range because no rate has been measured for them yet: cross-sell and replenishment (they have never fired), the 43,306 identified shoppers (never messaged), and campaigns (never sent). If any of those work, they are upside on top of this, and the target moves up with evidence rather than ahead of it.</div>
+    <p class="note">Keep this separate from the other retention number on this dashboard. Repeat customers already produced 22.6 of every ₹100 in July on their own, without any marketing pushing them. That measures the product; the 4.5% measures what the messaging causes. This goal is about the second one.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Quick wins · this week</h2><span class="kicker">before anything is built</span></div>
+    <ul class="check">
+      <li><label><input type="checkbox" data-k="q0"><span><b>Top up the Bitespeed wallet.</b> The balance is negative and the panel warns that campaigns will be disrupted after 30 July. Every flow in this plan stops if this is not cleared first.</span></label></li>
+      <li><label><input type="checkbox" data-k="q0c"><span><b>Pick one identification tool and shut the other down.</b> KwikPass and Nitro both run on the site doing the same job, and neither feeds a flow or a campaign. Compare identified volume, phone and email coverage, and which one can push an audience into Bitespeed; keep that one.</span></label></li>
+      <li><label><input type="checkbox" data-k="q0b"><span><b>Then put the survivor's data to work in flows and campaigns.</b> KwikPass alone identified 43,306 shoppers between 1 June and 26 July, with zero messages and ₹0 impacted against them. Sync that audience into Bitespeed and point it at the welcome and browse-recovery journeys. Nothing else in this plan reaches so many people for so little.</span></label></li>
+      <li><label><input type="checkbox" data-k="q1"><span><b>Turn on one popup and publish the Welcome journey together.</b> Zero opt-in tools are live and zero people have ever signed up, while a 7-step Welcome flow sits finished in Draft. Ask at the moment of intent: the login modal completes at 10.2 of every 100 opens against 0.8 for the always-on marketing popup.</span></label></li>
+      <li><label><input type="checkbox" data-k="q2"><span><b>Read the delay inside Product refill and set it from the data.</b> It has been live 14 days with no sends, which its own wait step may fully explain. Customers reorder at a median of 7 to 8 days, so the delay should sit just inside that, not weeks later.</span></label></li>
+      <li><label><input type="checkbox" data-k="q3"><span><b>Move the cross-sell delay from 20 days to 7 to 10 days.</b> The journeys are fine and first fire about 5 August, but by day 20 more than four in five repeat buyers have already reordered. At day 7 to 10 the message still reaches roughly half of them before they decide.</span></label></li>
+      <li><label><input type="checkbox" data-k="q4"><span><b>Sequence the checkout double-touch.</b> The WhatsApp message and the voice call both fire on the same abandonment. Send the message first and call only the people who did not click.</span></label></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Part 1 · Acquisition and capture</h2></div>
+    <ul class="check">
+      <li><label><input type="checkbox" data-k="p1a"><span><b>Build the popup properly once it is live:</b> phone and email, one first-order offer with a real expiry, shown on the gel and face-wash pages where the traffic lands.</span></label></li>
+      <li><label><input type="checkbox" data-k="p1b"><span><b>Review and publish the Draft Welcome journey</b> (7 steps, WhatsApp and email, built 16 June). Check that every message carries the same offer and deadline the popup promises before it goes live.</span></label></li>
+      <li><label><input type="checkbox" data-k="p1d"><span><b>Work the 29,787 subscribed prospects who have never bought.</b> They are reachable today, no capture needed. Start with a first-order campaign built on the two products that carry the brand, the Anti-Acne Gel and the Spots Reduction Cream, with the offer and its deadline stated plainly. This is the fastest revenue in the plan after the win-back.</span></label></li>
+      <li><label><input type="checkbox" data-k="p1e"><span><b>Settle the prospect definition first.</b> The subscribed-prospect segment reads 29,787 while the platform's own "never purchased" segment reads 25,095. Rebuild one clean segment before sending, so nobody is counted twice or missed.</span></label></li>
+      <li><label><input type="checkbox" data-k="p1c"><span><b>Delete the four empty "Untitled Journey" stubs</b> so the account reads clean and nobody publishes one by accident.</span></label></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Part 2 · Recovery</h2><span class="kicker">the flows exist; make them whole</span></div>
+    <ul class="check">
+      <li><label><input type="checkbox" data-k="p2a"><span><b>One clean checkout-abandonment journey</b> with prospect vs customer split, the product image, COD promoted, and a stated offer if one exists on site.</span></label></li>
+      <li><label><input type="checkbox" data-k="p2b"><span><b>Plug the COD leak.</b> Cancellation has fallen from 32.1% in May to 13.0% in July, so something is already working; finish the job. Rework COD Confirmation (0 clicks today) into a real confirm-or-cancel interaction, and fix conversion tracking on COD to Prepaid (19.4% click, 0 recorded conversions).</span></label></li>
+      <li><label><input type="checkbox" data-k="p2c"><span><b>Keep cart and browse abandonment</b> (already converting at 5.6% and 2.0%) and extend each series by one message with social proof.</span></label></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Part 3 · Activation and education</h2></div>
+    <ul class="check">
+      <li><label><input type="checkbox" data-k="p3a"><span><b>Build the routine-education series for first-time buyers.</b> Acne treatment needs adherence: how to use, what week 1 to 4 look like, when results show. The two "how to use" journeys are the seed; make education the post-purchase spine on both channels.</span></label></li>
+      <li><label><input type="checkbox" data-k="p3b"><span><b>Phase 1 campaign test:</b> an education send to recent first-buyers, measured on second-order rate inside 30 days (June cohort benchmark: 12.7%).</span></label></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Part 4 · Replenishment, cross-sell and upsell</h2><span class="kicker">timed to the 8-day median second-order window</span></div>
+    <ul class="check">
+      <li><label><input type="checkbox" data-k="p4a"><span><b>Replenishment fires day 20 to 30 after first purchase</b> (usage length of a gel or face wash), then again at the customer's own cadence. Repair the published refill journey, and review the Draft Reordering flow as the email half of it.</span></label></li>
+      <li><label><input type="checkbox" data-k="p4b"><span><b>Cross-sell inside the first two weeks, not at day 20:</b> of every 100 people who reorder, 48 have done it by day 7, 61 by day 10 and 82 by day 20. Use the paths the data already shows: gel buyers to the Spots Reduction Cream (21 did it unprompted) and cream buyers to the gel (26 did), both directions proven.</span></label></li>
+      <li><label><input type="checkbox" data-k="p4c"><span><b>Upsell the combo.</b> Nineteen gel buyers moved to the Cleanse and Treat Combo with no prompting, and only 15 of every 100 orders contain a combo at all. Point repeat gel buyers at the combo and basket size moves with them.</span></label></li>
+      <li><label><input type="checkbox" data-k="p4d"><span><b>Lead the whole programme with the Spots Reduction Cream and the Anti-Acne Gel.</b> The cream retains best (13.9 of every 100 buyers) and the gel is half of all first orders; between them they are the retention engine.</span></label></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Part 5 · Win-back · the biggest lever in this audit</h2></div>
+    <ul class="check">
+      <li><label><input type="checkbox" data-k="p5a"><span><b>Switch on Bitespeed email and run the win-back economically:</b> email first to the 24,798 dormant addresses in warmed batches, WhatsApp follow-up to whoever engages. The 90-day churn journey already converts 24 orders from 3,487 people; the same play against 29,225 people is a five-figure monthly stream if it holds within even half that rate (estimate, to be proven by the first wave).</span></label></li>
+      <li><label><input type="checkbox" data-k="p5b"><span><b>Segment the wave by what the grid says:</b> 792 lapsed VIPs and 2,558 at-risk two-timers get the loyalty angle first; the 25,882 sleeping one-timers get the comeback offer with the new-era story (better product, new prices, the relaunch).</span></label></li>
+      <li><label><input type="checkbox" data-k="p5c"><span><b>Start the campaign calendar.</b> Zero campaigns have ever been sent. Begin with 2 a month on WhatsApp to proven segments, alternating offer and education, and scale with response.</span></label></li>
+    </ul>
+  </div>
+
+  <div class="flag win"><b>How we execute:</b> Phase 1, send campaigns to each part's segments and measure what performs. Phase 2, automate the winners. No automation gets built before its campaign proves the audience.</div>
+
+  <div class="card">
+    <div class="cardhead"><h2>What success is measured on</h2><span class="kicker">every measure starts from today's verified number</span></div>
+    <div class="tiles">
+      <div class="tile"><div class="v">4.5% → 10-15%</div><div class="l">retention share of store revenue in 90 days, the one goal</div></div>
+      <div class="tile"><div class="v">11.2% → 20%</div><div class="l">relaunch customers who buy again</div></div>
+      <div class="tile"><div class="v">59 → 29,225</div><div class="l">dormant customers reached with a comeback message</div></div>
+      <div class="tile"><div class="v">0 → 29,787</div><div class="l">subscribed prospects invited to a first order</div></div>
+      <div class="tile"><div class="v">0 → 43,306</div><div class="l">identified shoppers who can actually be messaged</div></div>
+      <div class="tile"><div class="v">0 → 2+ / month</div><div class="l">campaigns sent to proven segments</div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<script>
+  var tabs=document.querySelectorAll('.tab');
+  function go(v){tabs.forEach(function(t){t.setAttribute('aria-selected', t.dataset.view===v);});
+    document.querySelectorAll('.view').forEach(function(s){s.classList.toggle('active',s.dataset.g===v);});
+    window.scrollTo({top:0});}
+  tabs.forEach(function(t){t.addEventListener('click',function(){go(t.dataset.view);});});
+  var VMAP={v1:'g1',v2:'g2',v3:'g4',v4:'g5',v5:'g6',v6:'g3'};
+  function fromHash(){var h=location.hash.replace('#','');if(VMAP[h]){go(VMAP[h]);return true;}return false;}
+  window.addEventListener('hashchange',fromHash);
+  if(location.hash){fromHash();}
+  else go('g1');
+  var KEY='aliteAuditPlanV1';
+  var saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){saved={};}
+  document.querySelectorAll('ul.check input[type="checkbox"]').forEach(function(cb){
+    var k=cb.dataset.k;
+    if(saved[k]) cb.checked=true;
+    cb.addEventListener('change',function(){
+      saved[k]=cb.checked;
+      try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}
+    });
+  });
+</script>
+</body>
+</html>
