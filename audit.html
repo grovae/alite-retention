@@ -521,10 +521,41 @@
       <thead><tr><th>Tool</th><th>Live on site</th><th class="num">Shoppers identified</th><th>Feeding flows or campaigns</th></tr></thead>
       <tbody>
         <tr><td><b>KwikPass (GoKwik)</b></td><td class="good-text">Yes</td><td class="num">43,306</td><td class="crit">No. Zero messages, ₹0 attributed.</td></tr>
-        <tr><td><b>Nitro</b></td><td class="good-text">Yes</td><td class="num warn">not yet supplied</td><td class="crit">No. Nothing reads it either.</td></tr>
+        <tr><td><b>Nitro</b></td><td class="good-text">Yes</td><td class="num">7,200</td><td class="crit">No, and it legally cannot. Its own panel reports <b>0 consented visitors</b>, and under the data protection rules only consented people may be contacted.</td></tr>
       </tbody>
     </table></div>
-    <div class="flag"><b>The decision, and how to make it:</b> keep the tool that identifies more people, carries the better phone and email coverage, and can push an audience straight into Bitespeed. Turn the other one off. The numbers needed to choose are KwikPass's 43,306 against Nitro's own identified and converted counts, which have not been pulled yet. Whichever survives, the same day it is chosen its audience should be wired into the welcome and browse-recovery journeys, because identification that nobody messages is a cost with no return.</div>
+    <div class="flag win"><b>The decision is now clear, and it is not close.</b> In July, Nitro identified 7,200 people out of 229,400 unique visitors, which is 3 in every 100, and <b>none of them consented</b>, so none of them may be messaged. KwikPass identifies several times more people and does it through a login, which is why its contacts can be messaged at all. Keep KwikPass as the retention identification layer. Nitro's only usable output is the 16,400 contacts its panel offers for advertising audiences, so it is worth keeping only if the performance team is actively retargeting with them today. If they are not, it is duplication and should be switched off.</div>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>Why nothing has ever been sent: the connection was never made</h2><span class="kicker">the KwikPass panel states the cause itself, 27 July 2026</span></div>
+    <div class="flag"><b>The panel's own banner reads: "KwikEngage isn't connected to KwikPass. Connect via your CSM or install the app to start engaging anonymous users."</b> That single missing connection explains every zero on this page. The identification is happening and being paid for; the pipe that would carry those people into a message was never installed.</div>
+    <div class="tblwrap"><table>
+      <thead><tr><th>What KwikPass reports it has delivered</th><th class="num">Value</th></tr></thead>
+      <tbody>
+        <tr><td>Messages sent</td><td class="num crit">none recorded</td></tr>
+        <tr><td>Messages delivered</td><td class="num crit">none recorded</td></tr>
+        <tr><td>Visits attributed to those messages</td><td class="num crit">0</td></tr>
+        <tr><td>Orders placed</td><td class="num crit">0</td></tr>
+        <tr><td>Revenue impacted</td><td class="num crit">₹0</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">This is the cheapest fix in the entire audit: it is an integration to switch on, not a flow to build. Everything else in the plan that depends on reaching identified shoppers sits behind it.</p>
+  </div>
+
+  <div class="card">
+    <div class="cardhead"><h2>And the identification itself is running far below what the tool normally delivers</h2><span class="kicker">KwikPass panel, its own platform and category averages shown alongside Alite's rate</span></div>
+    <p class="note" style="margin-top:0">How to read one row: Alite identifies 5.84 of every 100 sessions, while the average across all stores using KwikPass is 24.40.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Identification rate</th><th class="num">Sessions identified per 100</th><th class="num">Sessions identified at 458,000 sessions</th></tr></thead>
+      <tbody>
+        <tr><td><b>Alite today</b></td><td class="num crit">5.84</td><td class="num">26,730</td></tr>
+        <tr><td>Average for this category on KwikPass</td><td class="num">21.96</td><td class="num">100,577</td></tr>
+        <tr><td>Average across all KwikPass stores</td><td class="num">24.40</td><td class="num">111,752</td></tr>
+      </tbody>
+    </table></div>
+    <div class="flag"><b>There are two separate problems here, and both are fixable.</b> Alite identifies about a quarter of what the tool typically manages, and then messages none of the people it does identify. Closing the first gap alone would take identified sessions from 26,730 to somewhere near 100,000 on the same traffic. The likely cause is where and when the login is asked for, which matches what the capture funnel already shows: the always-on prompt is completed by 0.8 of every 100 people shown it, while the login modal, which appears at the moment someone chooses to sign in, is completed by 10.2.</div>
+    <p class="note">The panel's session count of 458,000 and the 43,306 identifications quoted elsewhere on this page come from two different views with different date ranges and different units, one counting identifications and the other identified sessions. Both are KwikPass's own figures. Re-run the KwikPass report for a single named month to put them on one basis.</p>
   </div>
 
   <div class="flag"><b>What the duplication is costing:</b> KwikPass alone already knows who 43,306 of these visitors are, and GoKwik's own value-delivery report shows zero messages sent, zero website landings, zero orders placed and ₹0 of impacted sales against every one of those identifications. The hardest part of retention, knowing who the anonymous visitor is, is solved twice over and used neither time.</div>
@@ -576,7 +607,7 @@
       <li><b>1 · Connect the 43,306 identified shoppers to something that sends.</b> They already exist and cost nothing more to acquire. Either sync the KwikPass identified audience into Bitespeed or switch on KwikPass messaging, and point them at a browse-recovery and welcome sequence.</li>
       <li><b>2 · One popup, live this week.</b> Phone plus email, one clear first-order offer with a stated expiry, shown on the anti-acne gel and face wash pages where the traffic lands.</li>
       <li><b>3 · Publish the Draft Welcome journey</b> the same day, so a new signup is answered within minutes and the offer is repeated with its deadline.</li>
-      <li><b>4 · Move the ask to the right moment.</b> The login modal completes at 10.2 of every 100 opens against 0.8 for the marketing popup. Ask when someone shows intent, not on arrival.</li>
+      <li><b>4 · Move the ask to the right moment, and lift the identification rate.</b> Alite identifies 5.84 of every 100 sessions against a 24.40 average across all KwikPass stores. The login modal completes at 10.2 of every 100 opens against 0.8 for the always-on prompt, so the fix is where and when the login is asked for.</li>
       <li><b>5 · Measure from today's numbers.</b> Identification rate 6.4%, login completion 0.8% of popup opens, and the share of identified shoppers who order become the running scoreboard.</li>
     </ul>
   </div>
@@ -618,7 +649,7 @@
     <ul class="check">
       <li><label><input type="checkbox" data-k="q0"><span><b>Top up the Bitespeed wallet.</b> The balance is negative and the panel warns that campaigns will be disrupted after 30 July. Every flow in this plan stops if this is not cleared first.</span></label></li>
       <li><label><input type="checkbox" data-k="q0c"><span><b>Pick one identification tool and shut the other down.</b> KwikPass and Nitro both run on the site doing the same job, and neither feeds a flow or a campaign. Compare identified volume, phone and email coverage, and which one can push an audience into Bitespeed; keep that one.</span></label></li>
-      <li><label><input type="checkbox" data-k="q0b"><span><b>Then put the survivor's data to work in flows and campaigns.</b> KwikPass alone identified 43,306 shoppers between 1 June and 26 July, with zero messages and ₹0 impacted against them. Sync that audience into Bitespeed and point it at the welcome and browse-recovery journeys. Nothing else in this plan reaches so many people for so little.</span></label></li>
+      <li><label><input type="checkbox" data-k="q0b"><span><b>Settle the Nitro question, then work the identified audience.</b> Nitro identified 7,200 people in July with zero consent, so they cannot be messaged at all; its only usable output is advertising audiences. Confirm with whoever runs the ad spend whether the 16,400 network contacts are being retargeted, and if not, switch Nitro off. Then point the KwikPass audience at the welcome and browse-recovery journeys.</span></label></li>
       <li><label><input type="checkbox" data-k="q1"><span><b>Turn on one popup and publish the Welcome journey together.</b> Zero opt-in tools are live and zero people have ever signed up, while a 7-step Welcome flow sits finished in Draft. Ask at the moment of intent: the login modal completes at 10.2 of every 100 opens against 0.8 for the always-on marketing popup.</span></label></li>
       <li><label><input type="checkbox" data-k="q2"><span><b>Read the delay inside Product refill and set it from the data.</b> It has been live 14 days with no sends, which its own wait step may fully explain. Customers reorder at a median of 7 to 8 days, so the delay should sit just inside that, not weeks later.</span></label></li>
       <li><label><input type="checkbox" data-k="q3"><span><b>Move the cross-sell delay from 20 days to 7 to 10 days.</b> The journeys are fine and first fire about 5 August, but by day 20 more than four in five repeat buyers have already reordered. At day 7 to 10 the message still reaches roughly half of them before they decide.</span></label></li>
@@ -682,7 +713,8 @@
       <div class="tile"><div class="v">11.2% → 20%</div><div class="l">relaunch customers who buy again</div></div>
       <div class="tile"><div class="v">59 → 29,225</div><div class="l">dormant customers reached with a comeback message</div></div>
       <div class="tile"><div class="v">0 → 29,787</div><div class="l">subscribed prospects invited to a first order</div></div>
-      <div class="tile"><div class="v">0 → 43,306</div><div class="l">identified shoppers who can actually be messaged</div></div>
+      <div class="tile"><div class="v">0 → connected</div><div class="l">KwikEngage joined to KwikPass, so identified shoppers can be messaged at all</div></div>
+      <div class="tile"><div class="v">5.84% → 15%+</div><div class="l">sessions identified (the average across KwikPass stores is 24.40%)</div></div>
       <div class="tile"><div class="v">0 → 2+ / month</div><div class="l">campaigns sent to proven segments</div></div>
     </div>
   </div>
